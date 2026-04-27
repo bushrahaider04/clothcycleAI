@@ -1,0 +1,6 @@
+{
+  "name": "ClothCycle AI",
+  "description": "A modern AI-powered platform for redistributing used clothes using intelligent matching based on location and weather.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
